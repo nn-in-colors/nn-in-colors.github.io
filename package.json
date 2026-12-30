@@ -1,0 +1,23 @@
+{
+  "name": "nn-in-colors",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "album:review": "node tools/pack.ts --review",
+    "album:seal": "node tools/pack.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test": "node --test tests/*.test.ts",
+    "build": "tsc && vite build && node tools/audit.ts",
+    "dev": "npm run build && vite preview --host 127.0.0.1",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "6.0.2",
+    "@fontsource/great-vibes": "6.0.3",
+    "@fontsource/marck-script": "6.0.0",
+    "@types/node": "26.6.12",
+    "sharp": "0.35.6",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
